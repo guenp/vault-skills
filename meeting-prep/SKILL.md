@@ -24,7 +24,7 @@ Fetch calendar events for a single day and create a daily note with meeting head
 1. **Determine the target date.** Parse the user's request:
    - "prep tomorrow" → next calendar day
    - "prep Monday" / "prep meetings for Monday" → the coming Monday
-   - "prep my meetings" (no date) → ask the user which day
+   - "prep my meetings" (no date) → today
    - If ambiguous, confirm with the user
 2. **Fetch calendar events** using gcalcli:
    ```bash
@@ -44,11 +44,14 @@ Fetch calendar events for a single day and create a daily note with meeting head
    - If it exists and has content, **do not overwrite** — ask the user before appending or replacing
    - If it exists but is empty, overwrite it
    - If it doesn't exist, create it
-7. **Write the daily note** using the format below.
+7. **Add an inspirational quote** at the very top of the daily note — a short, attributed quote in a blockquote. Pick a different quote each time.
+8. **Write the daily note** using the format below.
 
 ### Daily Note Format
 
 ```markdown
+> "Quote here." — Author
+
 # HH:MM — Meeting Title
 [Google Meet](https://meet.google.com/xxx-xxxx-xxx)
 

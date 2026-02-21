@@ -68,12 +68,10 @@ work on my signup task   # picks up a specific task from daily notes
 ```
 
 Claude will:
-- Find all `.md` files in `tasks/` (except README and queue)
-- Update the queue with current status
-- Add a status header to each task file with progress and a link to the log
+- Find all `.md` files in `tasks/` (except README)
 - Work through each task
 - Write a progress log to `daily/YYYY/MM/tasks/YYYY-MM-DD.md`
-- Update the log, task file header, and queue as it goes
+- Add a log link at the bottom of the task file
 
 ### 4. Review results
 
@@ -107,22 +105,8 @@ your-project/
 │       └── YYYY-MM-DD.md    # Progress logs
 ├── tasks/
 │   ├── README.md            # Usage guide
-│   ├── queue.md             # Task overview (auto-generated)
 │   ├── *.md                 # Task files (any name you want)
-│   └── output/              # Generated artifacts
 ```
-
-## Queue
-
-`tasks/queue.md` is an auto-generated overview of all your task files. Claude creates it during setup and keeps it updated as tasks are created, worked on, and completed.
-
-It shows:
-- A progress bar and summary (e.g., "3 of 5 task files complete")
-- A status table with each task's name, status, progress, start time, and log link
-
-If there are no task files, the queue shows a simple "No tasks found" message with a hint to create one.
-
-You don't need to edit the queue — Claude rebuilds it automatically. But it's a useful file to keep open in your editor for a quick glance at overall progress.
 
 ## Customizing
 
