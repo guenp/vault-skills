@@ -1,6 +1,6 @@
 ---
 name: tasks
-description: Markdown-based task system. Write tasks as checkboxes, tell Claude "do my tasks", and review results. Triggers on "set up tasks", "create a task", "do my tasks", "work on my X task", or "read my feedback".
+description: Markdown-based task system. Write tasks as checkboxes, tell Claude "do my tasks", and review results. Triggers on "set up tasks", "create a task", "do my tasks", "do today's tasks", "work on my X task", or "read my feedback".
 ---
 
 # Tasks
@@ -9,10 +9,11 @@ description: Markdown-based task system. Write tasks as checkboxes, tell Claude 
 
 - **"set up tasks"** → Set up the task system:
   1. Create `tasks/` folder with `README.md` and `overview.md` (copy from `assets/`)
-  2. Install the **Tasks** community plugin (`obsidian-tasks-plugin`) if not already installed — download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub release into `.obsidian/plugins/obsidian-tasks-plugin/`, add `"obsidian-tasks-plugin"` to `.obsidian/community-plugins.json` if missing
+  2. **Ask the user** if they want to install the **Tasks** community plugin (`obsidian-tasks-plugin`). If yes: download `main.js`, `manifest.json`, and `styles.css` from the latest GitHub release into `.obsidian/plugins/obsidian-tasks-plugin/`, add `"obsidian-tasks-plugin"` to `.obsidian/community-plugins.json` if missing. If no: skip.
   3. Show available commands
 - **"create a task"** → Create `tasks/<slug>.md` with `- [ ]` items pre-filled from user description.
 - **"do my tasks"** → Execute Tasks (see below)
+- **"do today's tasks"** → Do Today's Tasks (see below)
 - **"work on my X task"** → Search daily notes for matching task, create a task file, then Execute.
 - **"read my feedback"** → Read latest log in `daily/YYYY/MM/tasks/`, find `## Feedback`, act on it.
 
@@ -41,6 +42,16 @@ description: Markdown-based task system. Write tasks as checkboxes, tell Claude 
 - What was done
 - Key decisions
 ```
+
+---
+
+## Do Today's Tasks
+
+1. **Read today's daily note** at `daily/YYYY/MM/YYYY-MM-DD.md`
+2. **Find checkbox items** (`- [ ]`) in the note (e.g. under a `## Tasks` section)
+3. **Copy them** into a new task file at `tasks/YYYY-MM-DD-tasks.md`
+4. **Show the user** what was found and **ask to confirm** before executing
+5. If confirmed, **Execute Tasks** on that file (follow the Execute Tasks workflow above)
 
 ---
 
