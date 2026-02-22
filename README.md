@@ -19,7 +19,7 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 ## Quick Start
 
 1. Copy this `skills/` folder into your Obsidian vault.
-2. Reference the skills from your vault's `CLAUDE.md`:
+2. Copy [`example-CLAUDE.md`](example-CLAUDE.md) to the root of your vault as `CLAUDE.md` and customize it, or reference the skills from an existing `CLAUDE.md`:
    ```markdown
    - **"update weekly summary"** — follow `skills/daily-notes/SKILL.md`
    - **"prep my meetings"** — follow `skills/meeting-prep/SKILL.md`
