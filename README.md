@@ -14,7 +14,7 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 
 - [Claude Code](https://docs.anthropic.com/en/docs/claude-code) CLI
 - [Obsidian](https://obsidian.md/) vault
-- [gcalcli](https://github.com/insanum/gcalcli) (meeting-prep skill only) — authenticated with your Google account
+- [gcalcli](https://github.com/insanum/gcalcli) (meeting-prep skill only) — [authenticated with your Google account](https://github.com/insanum/gcalcli/blob/HEAD/docs/api-auth.md#part-1-setting-up-your-google-project)
 
 ## Quick Start
 
