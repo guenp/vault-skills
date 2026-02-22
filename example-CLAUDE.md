@@ -31,6 +31,38 @@ This is an Obsidian vault containing personal notes and knowledge management.
 - **Combine** duplicate todos
 - **No fluff** or unnecessary elaboration
 
+## Calendar Access
+
+Use `gcalcli` to fetch calendar events. First check if it's installed:
+
+```bash
+which gcalcli
+```
+
+**If installed**, fetch events with:
+
+```bash
+gcalcli agenda "YYYY-MM-DD" "YYYY-MM-DD+1" --tsv
+```
+
+Output is tab-separated: `start_date`, `start_time`, `end_date`, `end_time`, `title`.
+
+**"prepare my meetings"** workflow:
+1. Run `gcalcli agenda` for the requested date (default: today)
+2. Create (or update) the daily note at `daily/YYYY/MM/YYYY-MM-DD.md`
+3. Add an `## H2 header` for each meeting, with the time and title
+4. If the daily note already exists, only add headers for meetings not already present
+
+**If not installed**, tell the user:
+
+> `gcalcli` is not installed. Install it to enable calendar integration:
+>
+> - **macOS:** `brew install gcalcli`
+> - **Debian/Ubuntu:** `sudo apt install gcalcli`
+> - **pip:** `pip install gcalcli` (or `pipx install gcalcli`)
+>
+> See full instructions: https://github.com/insanum/gcalcli?tab=readme-ov-file#installation
+
 ## Folder Structure
 - **Daily notes:** `daily/`
 - **Summaries:** `summaries/`
