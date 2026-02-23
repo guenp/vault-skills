@@ -63,6 +63,9 @@ Output is tab-separated: `start_date`, `start_time`, `end_date`, `end_time`, `ti
 >
 > See full instructions: https://github.com/insanum/gcalcli?tab=readme-ov-file#installation
 
+## Task Execution
+- **Run independent tasks in parallel** using subagents — don't work through them sequentially
+
 ## Folder Structure
 - **Daily notes:** `daily/`
 - **Summaries:** `summaries/`
