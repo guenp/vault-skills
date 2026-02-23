@@ -18,6 +18,8 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 
 ## Installation
 
+### Option A: Install in your vault (recommended)
+
 1. **Open new vault in Obsidian**
    - Open Obsidian → **Create new vault** → select your vault folder
    - Optionally install the [Tasks](https://obsidian-tasks-group.github.io/obsidian-tasks/) and [Dataview](https://blacksmithgu.github.io/obsidian-dataview/) community plugins for enhanced rendering
@@ -37,6 +39,17 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
    > set up daily notes.
    ```
    Claude will create the folder structure, Obsidian settings, and task templates. It will confirm each location before writing.
+
+### Option B: Install in your ~/.claude folder
+
+If you want the skills available across all your projects (not just one vault), you can install them in your user-level Claude Code directory:
+
+1. **Clone the repo into ~/.claude/skills**
+   ```
+   git clone git@github.com:guenp/vault-skills.git ~/.claude/skills
+   ```
+
+   Claude Code automatically discovers `SKILL.md` files under `~/.claude/`, so the skills will be available in all your projects.
 
 ## Quick Start
 
