@@ -2,8 +2,6 @@
 
 Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/skills) for managing an Obsidian vault with AI. Drop them into your vault's `skills/` folder, point to them from your `CLAUDE.md`, and Claude Code can scaffold notes, summarize your week, prep meetings, and execute tasks — all from natural language.
 
-![Demo](demo.gif)
-
 ## Available Skills
 
 | Skill                         | Description                                                                                                             |
@@ -37,6 +35,8 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
    Claude will create the folder structure, Obsidian settings, and task templates. It will confirm each location before writing.
 
 ## Quick Start
+
+![Demo](demo.gif)
 
 Once installed, open Claude Code in your vault and use natural language:
 
