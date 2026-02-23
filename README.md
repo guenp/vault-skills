@@ -12,9 +12,11 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 | [writing](writing/)               | Research and write one-pagers, technical documents, and reports with optional docx export                               |
 | [skill-creator](skill-creator/)   | Guide for creating effective Claude Code skills with proper structure, progressive disclosure, and packaging             |
 
-## Installation
+## Example: Using the tasks skill
 
-![Install](install.gif)
+![Demo](demo.gif)
+
+## Installation
 
 1. **Open new vault in Obsidian**
    - Open Obsidian → **Create new vault** → select your vault folder
@@ -37,8 +39,6 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
    Claude will create the folder structure, Obsidian settings, and task templates. It will confirm each location before writing.
 
 ## Quick Start
-
-![Demo](demo.gif)
 
 Once installed, open Claude Code in your vault and use natural language:
 

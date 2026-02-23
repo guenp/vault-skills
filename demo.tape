@@ -3,8 +3,8 @@ Output skills/demo.gif
 
 Set Shell zsh
 Set FontSize 16
-Set Width 1200
-Set Height 800
+Set Width 800
+Set Height 600
 Set Padding 20
 
 Type "vim tasks/tasks.md"
@@ -24,10 +24,10 @@ Type ":wq"
 Enter
 Sleep 2s
 
-Type "claude --continue"
+Type "claude"
 Enter
 Sleep 5s
 
 Type "do my tasks."
 Enter
-Sleep 60s
+Sleep 30s
