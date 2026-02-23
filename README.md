@@ -14,7 +14,7 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 
 ## Example: Using the tasks skill
 
-![Demo](demo.gif)
+<img src="demo.gif" alt="Demo" width="600">
 
 ## Installation
 
