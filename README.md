@@ -4,11 +4,13 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 
 ## Available Skills
 
-| Skill                         | Description                                                                                                             |
-| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
-| [daily-notes](daily-notes/)   | Manage an Obsidian daily notes vault. Scaffold a new vault, generate weekly summaries, or summarize individual meetings |
-| [meeting-prep](meeting-prep/) | Fetch Google Calendar events and create daily notes pre-filled with meeting headers for note-taking                     |
-| [tasks](tasks/)               | Set up and run a markdown-based task system. Write tasks in any editor, tell Claude "do my tasks", and review results   |
+| Skill                             | Description                                                                                                             |
+| --------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| [daily-notes](daily-notes/)       | Manage an Obsidian daily notes vault. Scaffold a new vault, generate weekly summaries, or summarize individual meetings |
+| [meeting-prep](meeting-prep/)     | Fetch Google Calendar events and create daily notes pre-filled with meeting headers for note-taking                     |
+| [tasks](tasks/)                   | Set up and run a markdown-based task system. Write tasks in any editor, tell Claude "do my tasks", and review results   |
+| [writing](writing/)               | Research and write one-pagers, technical documents, and reports with optional docx export                               |
+| [skill-creator](skill-creator/)   | Guide for creating effective Claude Code skills with proper structure, progressive disclosure, and packaging             |
 
 ## Installation
 
