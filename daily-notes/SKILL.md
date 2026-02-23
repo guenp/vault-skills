@@ -5,6 +5,10 @@ description: Manage an Obsidian daily notes vault — scaffold a new vault, gene
 
 # Daily Notes
 
+## Calendars
+
+See [references/calendars.md](references/calendars.md) for ISO week number lookup tables (2025–2026).
+
 ## Routing
 
 Match the user's request to one of these workflows:
@@ -115,8 +119,3 @@ See [references/weekly-summary.md](references/weekly-summary.md) for full instru
 
 See [references/adhoc-summary.md](references/adhoc-summary.md) for full instructions, format, and examples.
 
----
-
-## Calendars
-
-See [references/calendars.md](references/calendars.md) for ISO week number lookup tables (2025–2026).

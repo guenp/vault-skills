@@ -2,6 +2,8 @@
 
 Read daily notes and update the living summary document with concise per-week highlights.
 
+**Before writing any summaries**, read [references/calendars.md](calendars.md) to look up the correct ISO week numbers for the dates you're summarizing.
+
 ## Paths
 
 - **Daily notes:** `daily/YYYY/MM/YYYY-MM-DD.md`
