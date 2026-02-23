@@ -20,6 +20,8 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 
 ### Option A: Install in your vault (recommended)
 
+This makes it easy to browse and edit skills directly from Obsidian.
+
 1. **Open new vault in Obsidian**
    - Open Obsidian → **Create new vault** → select your vault folder
    - Optionally install the [Tasks](https://obsidian-tasks-group.github.io/obsidian-tasks/) and [Dataview](https://blacksmithgu.github.io/obsidian-dataview/) community plugins for enhanced rendering
