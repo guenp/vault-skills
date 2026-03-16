@@ -82,24 +82,12 @@ Use the template in `skills/writing/assets/one-pager-template.md` as a starting 
 
 ## Docx Export Workflow
 
-Generate a `.docx` from a writing project's markdown file.
+Generate a `.docx` from a writing project's markdown file. This workflow uses the **docx** skill — invoke `/docx` or say "export to docx" to trigger it.
 
-### Pipeline
+See the `docx` skill for full pipeline details (scripts, reference template setup, and post-processing).
 
-The docx pipeline is: `convert_refs_to_footnotes.py` (markdown → footnoted markdown + pandoc) → `fix_docx.py` (post-process XML)
+### Quick Reference
 
-### Steps
-
-1. Run `convert_refs_to_footnotes.py` on the markdown file — this converts inline `[N]` references to pandoc footnotes, removes the References table from the body, and invokes pandoc
-2. Run `fix_docx.py` on the resulting `.docx` — this post-processes the XML (headers, borders, page breaks for appendices)
-3. Copy the final `.docx` to `docs/` (symlinked to Google Drive, syncs to Google Docs automatically)
-
-### Paths
-
-- **Scripts:** `docx-tools/convert_refs_to_footnotes.py`, `docx-tools/fix_docx.py`
-- **Output:** `docs/` (symlink to Google Drive)
-
-### Notes
-
-- Inline `[N]` references are converted to pandoc footnotes; the References table is removed from the body
-- Appendices start on a new page (pageBreakBefore on "Appendix A" heading)
+1. Run `convert_refs_to_footnotes.py` on the markdown → generates `.docx` via pandoc
+2. Run `fix_docx.py` on the `.docx` → fixes formatting (headings, borders, page breaks)
+3. Copy the final `.docx` to `docs/` (symlinked to Google Drive)
