@@ -11,6 +11,7 @@ Reusable [Claude Code skills](https://docs.anthropic.com/en/docs/claude-code/ski
 | [tasks](tasks/)                   | Set up and run a markdown-based task system. Write tasks in any editor, tell Claude "do my tasks", and review results   |
 | [writing](writing/)               | Research and write one-pagers, technical documents, and reports with optional docx export                               |
 | [skill-creator](skill-creator/)   | Guide for creating effective Claude Code skills with proper structure, progressive disclosure, and packaging             |
+| [influence](influence/)           | Improve emails, Slack messages, and other written communications using Dale Carnegie's principles                       |
 
 ## Example: Using the tasks skill
 
